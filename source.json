@@ -1,0 +1,28 @@
+{
+  "name": "Pitbox",
+  "identifier": "com.muwusiz.pitbox.source",
+  "apps": [
+    {
+      "name": "Pitbox",
+      "bundleIdentifier": "com.muwusiz.pitbox",
+      "developerName": "Muwusiz",
+      "localizedDescription": "Track your RC cars: electronics, gearing, top speed and maintenance.",
+      "iconURL": "https://raw.githubusercontent.com/Muwusiz/pitbox-releases/main/icon.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-14T23:29:56.721Z",
+          "downloadURL": "https://github.com/Muwusiz/pitbox-releases/releases/download/v0.1.0/Pitbox-0.1.0.ipa",
+          "size": 13108649,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Pitbox 0.1.0 (build 1)"
+        }
+      ]
+    }
+  ]
+}

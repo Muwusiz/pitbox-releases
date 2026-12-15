@@ -20,7 +20,7 @@
           "downloadURL": "https://github.com/Muwusiz/pitbox-releases/releases/download/v0.1.0/Pitbox-0.1.0.ipa",
           "size": 13108649,
           "minOSVersion": "26.0",
-          "localizedDescription": "Pitbox 0.1.0 (build 1)"
+          "localizedDescription": "First test build. It checks that Pitbox installs and updates through SideStore.\n\n- Garage tab with an empty garage and an Add car button. The button does nothing yet.\n- Settings tab showing the app version.\n\nKnown issue: the Garage title at the top of the first screen doesn't show. Fixed in the next version."
         }
       ]
     }

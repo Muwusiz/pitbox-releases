@@ -14,6 +14,15 @@
       },
       "versions": [
         {
+          "version": "0.2.0",
+          "buildVersion": "3",
+          "date": "2026-12-15T08:09:44.523Z",
+          "downloadURL": "https://github.com/Muwusiz/pitbox-releases/releases/download/v0.2.0/Pitbox-0.2.0.ipa",
+          "size": 14541822,
+          "minOSVersion": "26.0",
+          "localizedDescription": "The first version you can keep your whole garage in. It covers everything planned for version 1.\n\nCars\n- Add cars with photos, motor, ESC, servo, battery, gearing and tire size. Empty fields stay hidden.\n- Final drive ratio, pack voltage and top speed are calculated from what you enter.\n- Keep a to-do list for each car.\n- Copy a value from another car instead of typing it again.\n\nGarage\n- Search by name, motor or ESC.\n- Tap Edit to drag cars into the order you want.\n\nParts\n- Save servos with their speed and torque, and pick them on any car.\n- Pick from a built-in list of Castle and Hobbywing ESCs, or add your own.\n\nHistory\n- Every change to a car is recorded. Swipe a change to undo it.\n- Deleted cars can be restored from Recently Deleted in Settings.\n\nSettings\n- Choose units, volts per cell, accent color, the stats shown in the garage and the order of sections on the car screen.\n- Export everything to one file, and import it to replace or merge with what's on the phone.\n\nDeleting the app deletes its data, so export a backup now and then."
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1",
           "date": "2026-12-14T23:29:56.721Z",

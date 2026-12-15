@@ -14,6 +14,15 @@
       },
       "versions": [
         {
+          "version": "0.2.1",
+          "buildVersion": "4",
+          "date": "2026-12-15T22:54:04.176Z",
+          "downloadURL": "https://github.com/Muwusiz/pitbox-releases/releases/download/v0.2.1/Pitbox-0.2.1.ipa",
+          "size": 14619565,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Garages can now be shared between iPhones, and car details are typed right on the car screen.\n\nShared garage\n- Share your garage from Settings and invite people with a QR code or a pasted code. Everyone can edit, and History shows who changed what.\n- Changes sync while Pitbox is open. It still works offline and catches up later.\n- Starting a garage needs a setup code from whoever runs the sync server. People you invite don't need one.\n- Recover my garage lets the owner back in with the setup code after a reinstall or on a new iPhone.\n\nCars\n- Tap a value to type it in its row. Swipe the row to clear it.\n- Calculated speed is next to the car's name.\n- Rollout is calculated from the tire size and gearing.\n- Motor size is now part of Motor. Sizes you already entered are moved there.\n- The servo section shows speed and torque at the servo's highest voltage.\n- Photos on the car screen are shorter.\n\nGarage and parts\n- Redesigned garage cards.\n- ESCs and servos have their own Library tab.\n- Brand names are suggested as you type.\n\nSettings\n- Choose the order of sections and details on the car screen.\n- Added pink as an accent color.\n\nFixed the keyboard closing while typing in the servo and volts per cell forms.\n\nExport your data in Settings before updating, and install over the old version. Deleting the app deletes its data."
+        },
+        {
           "version": "0.2.0",
           "buildVersion": "3",
           "date": "2026-12-15T08:09:44.523Z",

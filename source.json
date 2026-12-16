@@ -14,6 +14,15 @@
       },
       "versions": [
         {
+          "version": "0.2.2",
+          "buildVersion": "5",
+          "date": "2026-12-16T04:25:23.373Z",
+          "downloadURL": "https://github.com/Muwusiz/pitbox-releases/releases/download/v0.2.2/Pitbox-0.2.2.ipa",
+          "size": 14622458,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Getting back into a shared garage is easier, and invites are sent as a link.\n\nShared garage\n- Each garage has its own recovery code, shown when you start sharing. It gets the owner back in after a reinstall or on a new iPhone. If your garage is already shared, make the code in Settings > Recovery code and save it somewhere other than your phone.\n- Everyone in a garage can invite people, not just the owner.\n- Invites are sent as a link that opens Pitbox. The QR code still works.\n- Removing someone cancels every open invite.\n- The setup code is now called the server password.\n\nCars\n- Motor RPM is calculated from kV, cell count and volts per cell. It can also show on the garage cards.\n\nSettings\n- Export data now includes your settings. Importing with Replace brings them back.\n- Settings are in a new order, with the shared garage near the bottom.\n- Stopping sharing and deleting a car ask twice.\n\nExport your data in Settings before updating, and install over the old version. Deleting the app deletes its data."
+        },
+        {
           "version": "0.2.1",
           "buildVersion": "4",
           "date": "2026-12-15T22:54:04.176Z",

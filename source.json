@@ -14,6 +14,15 @@
       },
       "versions": [
         {
+          "version": "0.2.4",
+          "buildVersion": "7",
+          "date": "2026-12-16T12:44:22.590Z",
+          "downloadURL": "https://github.com/Muwusiz/pitbox-releases/releases/download/v0.2.4/Pitbox-0.2.4.ipa",
+          "size": 14643816,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Cars have a place for notes, and servos have a size.\n\nCars\n- Notes: the button beside the menu at the top right of a car. They're separate from the to-dos.\n- One Edit button at the bottom right shows every empty value. It replaces Add details in each section.\n- Sections with nothing filled in are hidden until you tap Edit.\n- Maintenance is the first section. A layout you changed yourself stays as it is.\n\nLibrary\n- Servos can have a size: Micro, Mini, Shorty, Standard, Tall boy or 1/5th.\n\nSettings\n- In Car screen layout, dragging a section title moves the whole section with its values.\n\nEveryone in a shared garage needs this version to see notes and servo sizes.\n\nExport your data in Settings before updating, and install over the old version. Deleting the app deletes its data."
+        },
+        {
           "version": "0.2.3",
           "buildVersion": "6",
           "date": "2026-12-16T06:05:13.435Z",

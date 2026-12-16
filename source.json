@@ -14,6 +14,15 @@
       },
       "versions": [
         {
+          "version": "0.2.3",
+          "buildVersion": "6",
+          "date": "2026-12-16T06:05:13.435Z",
+          "downloadURL": "https://github.com/Muwusiz/pitbox-releases/releases/download/v0.2.3/Pitbox-0.2.3.ipa",
+          "size": 14639135,
+          "minOSVersion": "26.0",
+          "localizedDescription": "You can add your own values and sections to the car screen, and see every car's to-dos in one place.\n\nCars\n- Add your own values, such as shock oil or ride height, with a unit if they need one. Tap Add details on a car, then New value. Each one shows up on every car and in a shared garage.\n- Duplicate a car from its menu. Photos, to-dos and the best measured speed aren't copied.\n- Car screen layout can add, rename and remove sections.\n\nTo-dos\n- A new tab lists every car's open to-dos. Tap a car's name to open it.\n\nShared garage\n- Fixed: a phone that was offline when sharing stopped couldn't leave the garage.\n- Settings shows when the recovery code isn't saved on this phone.\n\nEveryone in a shared garage needs this version to see added values.\n\nExport your data in Settings before updating, and install over the old version. Deleting the app deletes its data."
+        },
+        {
           "version": "0.2.2",
           "buildVersion": "5",
           "date": "2026-12-16T04:25:23.373Z",

@@ -7,7 +7,7 @@
       "bundleIdentifier": "com.muwusiz.pitbox",
       "developerName": "Muwusiz",
       "localizedDescription": "Track your RC cars: electronics, gearing, top speed and maintenance.",
-      "iconURL": "https://raw.githubusercontent.com/Muwusiz/pitbox-releases/main/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/Muwusiz/pitbox-releases/main/icon.png?v=ca781cba",
       "appPermissions": {
         "entitlements": [],
         "privacy": {}

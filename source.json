@@ -14,6 +14,15 @@
       },
       "versions": [
         {
+          "version": "0.2.7",
+          "buildVersion": "10",
+          "date": "2026-12-18T22:38:47.644Z",
+          "downloadURL": "https://github.com/Muwusiz/pitbox-releases/releases/download/v0.2.7/Pitbox-0.2.7.ipa",
+          "size": 15324435,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Motor power, power to weight, and Pitbox keeps your place.\n\nCars\n- New values: peak motor power and continuous motor power, in watts, under Motor kV.\n- New calculated value: power to weight, under the top speed. It uses peak power, or continuous power when there's no peak. It shows W/lb or W/kg to match your weight unit.\n- Top speed is now called Calc. top speed.\n- The car's name and calculated speed stay at the top of the screen while you scroll.\n- The notes button is gray when a car has no notes and white when it has some.\n- A typed value saves when you leave the field, or after 10 seconds without typing.\n\nShared garages\n- When someone else changes a value, it now shows straight away on a car screen you already have open.\n\nSettings\n- Power to weight can be chosen as a stat on each garage card.\n\nApp\n- When iOS closes Pitbox in the background, it now reopens where you were: the same tab, the screens open in each tab, and Edit mode. Swiping Pitbox away still starts it fresh.\n\nFixed\n- The continuous motor power row no longer sits off-line with the rows around it.\n\nEveryone in a shared garage needs this version to see motor power values.\n\nExport your data in Settings before updating, and install over the old version. Deleting the app deletes its data."
+        },
+        {
           "version": "0.2.6",
           "buildVersion": "9",
           "date": "2026-12-18T08:47:28.451Z",

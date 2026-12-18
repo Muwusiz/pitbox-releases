@@ -14,6 +14,15 @@
       },
       "versions": [
         {
+          "version": "0.2.5",
+          "buildVersion": "8",
+          "date": "2026-12-18T01:48:47.682Z",
+          "downloadURL": "https://github.com/Muwusiz/pitbox-releases/releases/download/v0.2.5/Pitbox-0.2.5.ipa",
+          "size": 15320636,
+          "minOSVersion": "26.0",
+          "localizedDescription": "To-dos can be put in any order, and added from the To-dos tab.\n\nTo-dos\n- Drag a to-do to move it, on a car or in the To-dos tab. Each car keeps its own order.\n- Add a to-do from the To-dos tab with the add button, then pick the car.\n- Fixed: the Done list in the To-dos tab didn't appear after ticking off a to-do.\n\nShared garage\n- Fixed: changes made on two phones at nearly the same time could be saved in the wrong order.\n\nEveryone in a shared garage needs this version to see the order of to-dos.\n\nExport your data in Settings before updating, and install over the old version. Deleting the app deletes its data."
+        },
+        {
           "version": "0.2.4",
           "buildVersion": "7",
           "date": "2026-12-16T12:44:22.590Z",

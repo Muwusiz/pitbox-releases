@@ -14,6 +14,15 @@
       },
       "versions": [
         {
+          "version": "0.2.9",
+          "buildVersion": "12",
+          "date": "2026-12-19T07:09:57.385Z",
+          "downloadURL": "https://github.com/Muwusiz/pitbox-releases/releases/download/v0.2.9/Pitbox-0.2.9.ipa",
+          "size": 15350719,
+          "minOSVersion": "26.0",
+          "localizedDescription": "One search for everything, sorting, and a gearing calculator.\n\nNew\n- Search finds cars by their parts, notes, to-dos and values, and shows matching ESCs and servos below. Try a servo name, \"6S\", \"over 60 mph\" or \"no photo\".\n- ESCs and servos list the cars that use them. Tap one to open the car.\n- Sort the garage by name, calculated speed, measured speed or to-dos, or keep your own order.\n- Gearing calculator in a car's ••• menu. Try other gears, tires or batteries, and see the speed with each pinion and spur. The car isn't changed.\n- Cars without a photo have an Add photo button on the garage list.\n- Report a problem or suggest a change in Settings. Your name and cars are not sent.\n\nChanged\n- Pounds, kilograms and inches keep two decimals.\n- A faster best speed gets today's date.\n- Garage cards show to-dos as \"2 to-dos\".\n\nFixed\n- Numbers typed with a decimal comma, or starting with a point like .5, were erased.\n- Cancelling an export counted as an export.\n\nExport your data in Settings before updating, and install over the old version. Deleting the app deletes its data."
+        },
+        {
           "version": "0.2.8",
           "buildVersion": "11",
           "date": "2026-12-19T01:06:46.446Z",

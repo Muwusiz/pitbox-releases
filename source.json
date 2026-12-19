@@ -14,6 +14,15 @@
       },
       "versions": [
         {
+          "version": "0.2.8",
+          "buildVersion": "11",
+          "date": "2026-12-19T01:06:46.446Z",
+          "downloadURL": "https://github.com/Muwusiz/pitbox-releases/releases/download/v0.2.8/Pitbox-0.2.8.ipa",
+          "size": 15328159,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Pitbox reopens where you were after iOS closes it.\n\nFixed\n- 0.2.7 often opened on the Garage list after iOS closed Pitbox in the background. It now reopens on the same tab, with the same screens open in each tab and Edit mode still on.\n- Swiping Pitbox away still starts it fresh.\n\nHow far you had scrolled and half-typed text don't come back.\n\nExport your data in Settings before updating, and install over the old version. Deleting the app deletes its data."
+        },
+        {
           "version": "0.2.7",
           "buildVersion": "10",
           "date": "2026-12-18T22:38:47.644Z",
